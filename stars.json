@@ -1,8 +1,8 @@
 [
   {
     "full_name": "joho/godotenv",
-    "stargazers_count": 10693,
-    "open_issues_count": 89,
+    "stargazers_count": 10695,
+    "open_issues_count": 88,
     "forks_count": 470
   },
   {
@@ -13,45 +13,45 @@
   },
   {
     "full_name": "golang-standards/project-layout",
-    "stargazers_count": 56758,
+    "stargazers_count": 56753,
     "open_issues_count": 93,
-    "forks_count": 5412
+    "forks_count": 5410
   },
   {
     "full_name": "meysamhadeli/shop-golang-microservices",
     "stargazers_count": 575,
     "open_issues_count": 5,
-    "forks_count": 91
+    "forks_count": 92
   },
   {
     "full_name": "ThreeDotsLabs/wild-workouts-go-ddd-example",
-    "stargazers_count": 6510,
+    "stargazers_count": 6511,
     "open_issues_count": 29,
-    "forks_count": 595
+    "forks_count": 606
   },
   {
     "full_name": "yorukot/superfile",
-    "stargazers_count": 24139,
-    "open_issues_count": 287,
-    "forks_count": 837
+    "stargazers_count": 24151,
+    "open_issues_count": 288,
+    "forks_count": 830
   },
   {
     "full_name": "ente/ente",
-    "stargazers_count": 30553,
-    "open_issues_count": 191,
-    "forks_count": 1941
+    "stargazers_count": 30713,
+    "open_issues_count": 196,
+    "forks_count": 1955
   },
   {
     "full_name": "neondatabase/neon",
-    "stargazers_count": 23416,
-    "open_issues_count": 591,
-    "forks_count": 1153
+    "stargazers_count": 23453,
+    "open_issues_count": 592,
+    "forks_count": 1158
   },
   {
     "full_name": "appwrite/appwrite",
-    "stargazers_count": 58689,
-    "open_issues_count": 606,
-    "forks_count": 5919
+    "stargazers_count": 58716,
+    "open_issues_count": 627,
+    "forks_count": 5918
   },
   {
     "full_name": "nidorx/matcaps",
@@ -67,9 +67,9 @@
   },
   {
     "full_name": "conductor-oss/conductor",
-    "stargazers_count": 32516,
-    "open_issues_count": 303,
-    "forks_count": 1090
+    "stargazers_count": 32530,
+    "open_issues_count": 307,
+    "forks_count": 1091
   },
   {
     "full_name": "wayoda/LedControl",
@@ -79,7 +79,7 @@
   },
   {
     "full_name": "WeMakeDevs/roadmaps",
-    "stargazers_count": 4055,
+    "stargazers_count": 4053,
     "open_issues_count": 40,
     "forks_count": 1146
   },
@@ -91,9 +91,9 @@
   },
   {
     "full_name": "adrianhajdin/project_3D_developer_portfolio",
-    "stargazers_count": 7133,
+    "stargazers_count": 7135,
     "open_issues_count": 124,
-    "forks_count": 1694
+    "forks_count": 1691
   },
   {
     "full_name": "Google-Summer-of-Code-Archive/gsoc-proposals-archive",
@@ -109,9 +109,9 @@
   },
   {
     "full_name": "Netflix/conductor",
-    "stargazers_count": 12752,
+    "stargazers_count": 12754,
     "open_issues_count": 164,
-    "forks_count": 2322
+    "forks_count": 2321
   },
   {
     "full_name": "datreeio/datree",
@@ -121,7 +121,7 @@
   },
   {
     "full_name": "dailydotdev/daily",
-    "stargazers_count": 20165,
+    "stargazers_count": 20167,
     "open_issues_count": 8,
     "forks_count": 580
   },
@@ -129,7 +129,7 @@
     "full_name": "EddieHubCommunity/open-source-practice",
     "stargazers_count": 721,
     "open_issues_count": 5,
-    "forks_count": 2846
+    "forks_count": 2845
   },
   {
     "full_name": "verma-kunal/DevOps-90",
@@ -141,13 +141,13 @@
     "full_name": "Dun-sin/Code-Magic",
     "stargazers_count": 388,
     "open_issues_count": 5,
-    "forks_count": 188
+    "forks_count": 187
   },
   {
     "full_name": "Chalarangelo/30-seconds-of-interviews",
-    "stargazers_count": 12118,
+    "stargazers_count": 12114,
     "open_issues_count": 19,
-    "forks_count": 963
+    "forks_count": 964
   },
   {
     "full_name": "sanyam810/LeetCode_TopicWise_Problems",
@@ -157,9 +157,9 @@
   },
   {
     "full_name": "kunal-kushwaha/DevOps-Bootcamp",
-    "stargazers_count": 2435,
+    "stargazers_count": 2438,
     "open_issues_count": 62,
-    "forks_count": 1363
+    "forks_count": 1364
   },
   {
     "full_name": "sanyam810/ERC20_Token",
